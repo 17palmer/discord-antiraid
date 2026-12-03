@@ -1,0 +1,10 @@
+{
+  "prefix": "!",
+  "joinThreshold": 8,
+  "joinWindowMs": 10000,
+  "spamThreshold": 6,
+  "spamWindowMs": 7000,
+  "timeoutSeconds": 60,
+  "logChannelId": "",
+  "lockdownChannelIds": []
+}
